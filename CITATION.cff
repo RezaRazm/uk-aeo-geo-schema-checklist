@@ -24,6 +24,13 @@ keywords:
 license: "MIT"
 version: "1.0.0"
 date-released: "2026-12-29"
+identifiers:
+  - type: url
+    value: "https://www.libhunt.com/r/uk-aeo-geo-schema-checklist"
+    description: "LibHunt open-source repository index entry"
+  - type: url
+    value: "https://www.protocols.io/workspaces/hand-on-web---uk-aeo-geo-and-schema-audit-methodol"
+    description: "Protocols.io public AEO/GEO and schema audit methodology workspace"
 references:
   - type: website
     title: "Hand On Web — AI Visibility & GEO Services (UK)"

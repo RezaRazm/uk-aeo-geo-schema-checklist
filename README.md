@@ -73,12 +73,16 @@ AI search engines cross-check your website against independent UK sources (Googl
 
 ---
 
-## Related Free Browser Tools
+## Related Free Browser Tools & Open References
 
 If you prefer a hosted browser audit without running the CLI locally:
 - [AI Visibility Checker](https://www.handonweb.com/ai-visibility-checker) — check how AI assistants describe and compare a UK business against local competitors.
 - [Website Health Check](https://www.handonweb.com/website-health-check) — quick technical and mobile readiness check.
 - [AI Visibility & GEO Services](https://www.handonweb.com/services/ai-visibility) — full technical AEO/GEO auditing from [Hand On Web Ltd](https://www.handonweb.com/) (Riverside Innovation Centre, 1 Castle Drive, Chester `CH1 1SL`).
+
+Open repository & methodology indexes:
+- [LibHunt Index — uk-aeo-geo-schema-checklist](https://www.libhunt.com/r/uk-aeo-geo-schema-checklist)
+- [Protocols.io Public Workspace — UK AEO/GEO & Schema Audit Methodology](https://www.protocols.io/workspaces/hand-on-web---uk-aeo-geo-and-schema-audit-methodol)
 
 ---
 
