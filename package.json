@@ -1,0 +1,32 @@
+{
+  "name": "uk-aeo-geo-schema-checklist",
+  "version": "1.0.0",
+  "description": "Practical 2026 UK AEO/GEO, JSON-LD schema and AI crawler readiness checklist with a zero-dependency Node.js validator CLI.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Hand On Web Ltd <info@handonweb.com> (https://www.handonweb.com/)",
+  "homepage": "https://www.handonweb.com/services/ai-visibility",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/RezaRazm/uk-aeo-geo-schema-checklist.git"
+  },
+  "bin": {
+    "check-aeo": "./bin/check-aeo.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "aeo",
+    "geo",
+    "seo",
+    "json-ld",
+    "schema-org",
+    "llms-txt",
+    "ai-search",
+    "uk-seo"
+  ]
+}

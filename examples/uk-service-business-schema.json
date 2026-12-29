@@ -1,0 +1,45 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": ["Organization", "ProfessionalService"],
+      "@id": "https://example.co.uk/#organization",
+      "name": "Example Digital Ltd",
+      "url": "https://example.co.uk/",
+      "telephone": "+44 1244 000000",
+      "email": "info@example.co.uk",
+      "foundingDate": "2021",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Companies House UK",
+        "value": "00000000"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "1 Example Street",
+        "addressLocality": "Chester",
+        "addressRegion": "Cheshire",
+        "postalCode": "CH1 1AA",
+        "addressCountry": "GB"
+      },
+      "areaServed": [
+        { "@type": "City", "name": "Chester" },
+        { "@type": "AdministrativeArea", "name": "Cheshire" },
+        { "@type": "Country", "name": "United Kingdom" }
+      ],
+      "sameAs": [
+        "https://www.linkedin.com/company/example-digital/",
+        "https://find-and-update.company-information.service.gov.uk/company/00000000"
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://example.co.uk/services/ai-visibility/#service",
+      "name": "AI Search Visibility & GEO Auditing",
+      "serviceType": "Answer Engine Optimisation (AEO) and Generative Engine Optimisation (GEO)",
+      "provider": { "@id": "https://example.co.uk/#organization" },
+      "areaServed": { "@type": "Country", "name": "United Kingdom" },
+      "url": "https://example.co.uk/services/ai-visibility"
+    }
+  ]
+}
