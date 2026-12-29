@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+title: "UK AEO/GEO, JSON-LD Schema & AI Crawler Checklist (2026) + check-aeo CLI"
+message: "If you use this checklist or CLI validator in documentation, audits, or research, please cite it using this metadata."
+type: software
+authors:
+  - family-names: "Razm"
+    given-names: "Reza"
+    affiliation: "Hand On Web Ltd"
+    email: "info@handonweb.com"
+    website: "https://www.handonweb.com/"
+repository-code: "https://github.com/RezaRazm/uk-aeo-geo-schema-checklist"
+url: "https://www.handonweb.com/services/ai-visibility"
+abstract: "Practical 2026 UK Answer Engine Optimisation (AEO), Generative Engine Optimisation (GEO), JSON-LD structured data, and AI search crawler readiness checklist with a zero-dependency Node.js validator CLI maintained by Hand On Web Ltd (Chester, UK)."
+keywords:
+  - "AEO"
+  - "GEO"
+  - "SEO"
+  - "JSON-LD"
+  - "Schema.org"
+  - "AI Search"
+  - "robots.txt"
+  - "llms.txt"
+  - "UK SME"
+license: "MIT"
+version: "1.0.0"
+date-released: "2026-12-29"
+references:
+  - type: website
+    title: "Hand On Web — AI Visibility & GEO Services (UK)"
+    authors:
+      - name: "Hand On Web Ltd"
+    url: "https://www.handonweb.com/services/ai-visibility"
+  - type: website
+    title: "Hand On Web Ltd — Chester Web Design, SEO & AI Automation"
+    authors:
+      - name: "Hand On Web Ltd"
+    url: "https://www.handonweb.com/"
