@@ -1,0 +1,30 @@
+{
+  "title": "UK AEO/GEO, JSON-LD Schema & AI Crawler Checklist (2026) + check-aeo CLI",
+  "description": "Practical 2026 UK Answer Engine Optimisation (AEO), Generative Engine Optimisation (GEO), JSON-LD structured data and AI search crawler readiness checklist with a zero-dependency Node.js validator CLI.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Razm, Reza",
+      "affiliation": "Hand On Web Ltd"
+    }
+  ],
+  "keywords": [
+    "AEO",
+    "GEO",
+    "SEO",
+    "JSON-LD",
+    "Schema.org",
+    "AI Search",
+    "robots.txt",
+    "UK SME"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://www.handonweb.com/services/ai-visibility",
+      "relation": "isSupplementTo",
+      "resource_type": "other",
+      "scheme": "url"
+    }
+  ]
+}
