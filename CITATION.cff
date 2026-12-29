@@ -31,6 +31,9 @@ identifiers:
   - type: url
     value: "https://www.protocols.io/workspaces/hand-on-web---uk-aeo-geo-and-schema-audit-methodol"
     description: "Protocols.io public AEO/GEO and schema audit methodology workspace"
+  - type: url
+    value: "https://public.tableau.com/app/profile/hand.on.web.ltd/viz/UKSMEAEOGEOandSchemaAuditChecklist2026-HandOnWeb/Sheet1"
+    description: "Tableau Public interactive 2026 UK SME AEO, GEO and Schema Audit Checklist visualization"
 references:
   - type: website
     title: "Hand On Web — AI Visibility & GEO Services (UK)"

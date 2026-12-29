@@ -83,6 +83,7 @@ If you prefer a hosted browser audit without running the CLI locally:
 Open repository & methodology indexes:
 - [LibHunt Index — uk-aeo-geo-schema-checklist](https://www.libhunt.com/r/uk-aeo-geo-schema-checklist)
 - [Protocols.io Public Workspace — UK AEO/GEO & Schema Audit Methodology](https://www.protocols.io/workspaces/hand-on-web---uk-aeo-geo-and-schema-audit-methodol)
+- [Tableau Public Interactive Viz — UK SME AEO, GEO & Schema Audit Checklist 2026](https://public.tableau.com/app/profile/hand.on.web.ltd/viz/UKSMEAEOGEOandSchemaAuditChecklist2026-HandOnWeb/Sheet1)
 
 ---
 
