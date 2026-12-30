@@ -10,11 +10,12 @@ authors:
     website: "https://www.handonweb.com/"
 repository-code: "https://github.com/RezaRazm/uk-aeo-geo-schema-checklist"
 url: "https://www.handonweb.com/services/ai-visibility"
-abstract: "Practical 2026 UK Answer Engine Optimisation (AEO), Generative Engine Optimisation (GEO), JSON-LD structured data, and AI search crawler readiness checklist with a zero-dependency Node.js validator CLI maintained by Hand On Web Ltd (Chester, UK)."
+abstract: "Practical 2026 UK Answer Engine Optimisation (AEO), Generative Engine Optimisation (GEO), JSON-LD structured data, and AI search crawler readiness checklist with a zero-dependency Node.js validator CLI and companion free browser SEO/AEO tools maintained by Hand On Web Ltd (Chester, UK)."
 keywords:
   - "AEO"
   - "GEO"
   - "SEO"
+  - "Technical SEO"
   - "JSON-LD"
   - "Schema.org"
   - "AI Search"
@@ -23,7 +24,7 @@ keywords:
   - "UK SME"
 license: "MIT"
 version: "1.0.0"
-date-released: "2026-12-29"
+date-released: "2026-12-30"
 identifiers:
   - type: url
     value: "https://www.libhunt.com/r/uk-aeo-geo-schema-checklist"
@@ -36,12 +37,42 @@ identifiers:
     description: "Tableau Public interactive 2026 UK SME AEO, GEO and Schema Audit Checklist visualization"
 references:
   - type: website
-    title: "Hand On Web — AI Visibility & GEO Services (UK)"
+    title: "Hand On Web Ltd — Chester Web Design, Technical SEO & AI Automation"
+    authors:
+      - name: "Hand On Web Ltd"
+    url: "https://www.handonweb.com/"
+  - type: website
+    title: "Hand On Web — AI Visibility (AEO & GEO) Services (UK)"
     authors:
       - name: "Hand On Web Ltd"
     url: "https://www.handonweb.com/services/ai-visibility"
   - type: website
-    title: "Hand On Web Ltd — Chester Web Design, SEO & AI Automation"
+    title: "Hand On Web — Technical SEO Services (UK)"
     authors:
       - name: "Hand On Web Ltd"
-    url: "https://www.handonweb.com/"
+    url: "https://www.handonweb.com/services/seo"
+  - type: website
+    title: "Hand On Web — Free Browser SEO, Schema & AI Visibility Tools"
+    authors:
+      - name: "Hand On Web Ltd"
+    url: "https://www.handonweb.com/tools"
+  - type: software
+    title: "Hand On Web — AI Visibility Checker"
+    authors:
+      - name: "Hand On Web Ltd"
+    url: "https://www.handonweb.com/ai-visibility-checker"
+  - type: software
+    title: "Hand On Web — Website Health Check"
+    authors:
+      - name: "Hand On Web Ltd"
+    url: "https://www.handonweb.com/website-health-check"
+  - type: software
+    title: "Hand On Web — JSON-LD Schema Markup Generator"
+    authors:
+      - name: "Hand On Web Ltd"
+    url: "https://www.handonweb.com/tools/schema-markup-generator"
+  - type: software
+    title: "Hand On Web — Robots.txt Generator"
+    authors:
+      - name: "Hand On Web Ltd"
+    url: "https://www.handonweb.com/tools/robots-txt-generator"

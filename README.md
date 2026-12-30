@@ -2,7 +2,7 @@
 
 A practical engineering checklist and zero-dependency Node.js CLI validator (`check-aeo`) for auditing UK SME websites for **Answer Engine Optimisation (AEO)**, **Generative Engine Optimisation (GEO)**, clean **JSON-LD structured data**, and **AI search crawler readiness** (Google AI Overviews / AI Mode, ChatGPT Search, Perplexity, and Claude).
 
-Maintained by [Hand On Web Ltd](https://www.handonweb.com/) (Chester, UK · Companies House `15037917` · Google Partner) as part of our open engineering documentation for [AI Visibility & GEO services](https://www.handonweb.com/services/ai-visibility).
+Maintained by [Hand On Web Ltd](https://www.handonweb.com/) (Chester, UK · Companies House `15037917` · ICO `ZC232436` · Google Partner) as part of our open engineering documentation for [AI Visibility & GEO services](https://www.handonweb.com/services/ai-visibility), [Technical SEO services](https://www.handonweb.com/services/seo), and our [free browser SEO & AI tools hub](https://www.handonweb.com/tools).
 
 ---
 
@@ -73,14 +73,31 @@ AI search engines cross-check your website against independent UK sources (Googl
 
 ---
 
-## Related Free Browser Tools & Open References
+## Related Free Browser SEO, AEO/GEO & Schema Tools
 
-If you prefer a hosted browser audit without running the CLI locally:
-- [AI Visibility Checker](https://www.handonweb.com/ai-visibility-checker) — check how AI assistants describe and compare a UK business against local competitors.
-- [Website Health Check](https://www.handonweb.com/website-health-check) — quick technical and mobile readiness check.
-- [AI Visibility & GEO Services](https://www.handonweb.com/services/ai-visibility) — full technical AEO/GEO auditing from [Hand On Web Ltd](https://www.handonweb.com/) (Riverside Innovation Centre, 1 Castle Drive, Chester `CH1 1SL`).
+If you prefer hosted browser checks alongside the local CLI, [Hand On Web Ltd](https://www.handonweb.com/) (Riverside Innovation Centre, 1 Castle Drive, Chester `CH1 1SL`) maintains a suite of [free browser SEO & AI visibility tools](https://www.handonweb.com/tools):
 
-Open repository & methodology indexes:
+### Flagship AI Visibility & Site Audits
+- [AI Visibility Checker](https://www.handonweb.com/ai-visibility-checker) — checks how AI assistants discover, describe, and compare a UK business against local competitors.
+- [Website Health Check](https://www.handonweb.com/website-health-check) — runs a fast technical SEO, mobile readiness, and on-page hygiene check.
+
+### Technical SEO, Schema & Crawl Tools
+- [Schema Markup Generator](https://www.handonweb.com/tools/schema-markup-generator) — generates clean JSON-LD structured data for `Organization`, `LocalBusiness`, and service pages.
+- [Robots.txt Generator](https://www.handonweb.com/tools/robots-txt-generator) — builds crawler policies separating search retrieval bots (`Googlebot`, `Bingbot`, `OAI-SearchBot`) from AI training crawlers.
+- [XML Sitemap Generator](https://www.handonweb.com/tools/sitemap-generator) — creates standards-compliant XML sitemaps for clean index discovery.
+- [Meta Tag Generator](https://www.handonweb.com/tools/meta-tag-generator) — builds valid HTML title, description, canonical, and metadata tags.
+- [Google SERP Preview Tool](https://www.handonweb.com/tools/serp-preview) — previews desktop and mobile title/meta pixel truncation before deployment.
+- [Heading Structure Checker](https://www.handonweb.com/tools/heading-checker) — audits H1–H6 semantic outline hierarchy for search crawlers and answer engines.
+- [Redirect Chain Checker](https://www.handonweb.com/tools/redirect-checker) — traces 301/302/307/308 redirect hops, loops, and final HTTP status codes.
+- [Open Graph & Social Card Checker](https://www.handonweb.com/tools/open-graph-checker) — validates server-rendered `og:*` and social share metadata.
+- [Website Speed Test](https://www.handonweb.com/tools/website-speed-test) — checks page load performance and Core Web Vitals signals.
+- [SSL Certificate Checker](https://www.handonweb.com/tools/ssl-checker) — verifies HTTPS certificate chain validity, expiry, and TLS health.
+
+### UK SME Planning & Agency Services
+- [AI ROI Calculator](https://www.handonweb.com/tools/ai-roi-calculator) — estimates time-saving and enquiry-response payback for UK SME AI automation projects.
+- [AI Visibility (AEO & GEO) Services](https://www.handonweb.com/services/ai-visibility) & [Technical SEO Services](https://www.handonweb.com/services/seo) — full technical auditing and implementation from [Hand On Web Ltd](https://www.handonweb.com/).
+
+### Open Repository & Methodology Indexes
 - [LibHunt Index — uk-aeo-geo-schema-checklist](https://www.libhunt.com/r/uk-aeo-geo-schema-checklist)
 - [Protocols.io Public Workspace — UK AEO/GEO & Schema Audit Methodology](https://www.protocols.io/workspaces/hand-on-web---uk-aeo-geo-and-schema-audit-methodol)
 - [Tableau Public Interactive Viz — UK SME AEO, GEO & Schema Audit Checklist 2026](https://public.tableau.com/app/profile/hand.on.web.ltd/viz/UKSMEAEOGEOandSchemaAuditChecklist2026-HandOnWeb/Sheet1)
