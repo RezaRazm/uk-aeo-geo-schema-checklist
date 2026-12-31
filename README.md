@@ -1,5 +1,7 @@
 # UK AEO/GEO, JSON-LD Schema & AI Crawler Checklist (2026)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25816837.svg)](https://doi.org/10.5281/zenodo.25816837)
+
 A practical engineering checklist and zero-dependency Node.js CLI validator (`check-aeo`) for auditing UK SME websites for **Answer Engine Optimisation (AEO)**, **Generative Engine Optimisation (GEO)**, clean **JSON-LD structured data**, and **AI search crawler readiness** (Google AI Overviews / AI Mode, ChatGPT Search, Perplexity, and Claude).
 
 Maintained by [Hand On Web Ltd](https://www.handonweb.com/) (Chester, UK · Companies House `15037917` · ICO `ZC232436` · Google Partner) as part of our open engineering documentation for [AI Visibility & GEO services](https://www.handonweb.com/services/ai-visibility), [Technical SEO services](https://www.handonweb.com/services/seo), and our [free browser SEO & AI tools hub](https://www.handonweb.com/tools).
@@ -98,6 +100,7 @@ If you prefer hosted browser checks alongside the local CLI, [Hand On Web Ltd](h
 - [AI Visibility (AEO & GEO) Services](https://www.handonweb.com/services/ai-visibility) & [Technical SEO Services](https://www.handonweb.com/services/seo) — full technical auditing and implementation from [Hand On Web Ltd](https://www.handonweb.com/).
 
 ### Open Repository & Methodology Indexes
+- [CERN Zenodo Permanent Archive (v1.0.0 DOI: `10.5281/zenodo.25816837`)](https://doi.org/10.5281/zenodo.25816837) · [Concept DOI (`10.5281/zenodo.25816836`)](https://doi.org/10.5281/zenodo.25816836)
 - [LibHunt Index — uk-aeo-geo-schema-checklist](https://www.libhunt.com/r/uk-aeo-geo-schema-checklist)
 - [Protocols.io Public Workspace — UK AEO/GEO & Schema Audit Methodology](https://www.protocols.io/workspaces/hand-on-web---uk-aeo-geo-and-schema-audit-methodol)
 - [Tableau Public Interactive Viz — UK SME AEO, GEO & Schema Audit Checklist 2026](https://public.tableau.com/app/profile/hand.on.web.ltd/viz/UKSMEAEOGEOandSchemaAuditChecklist2026-HandOnWeb/Sheet1)

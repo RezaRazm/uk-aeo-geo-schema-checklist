@@ -24,8 +24,18 @@ keywords:
   - "UK SME"
 license: "MIT"
 version: "1.0.0"
-date-released: "2026-12-30"
+doi: "10.5281/zenodo.25816837"
+date-released: "2026-12-31"
 identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25816837"
+    description: "CERN Zenodo archived release v1.0.0 DOI"
+  - type: doi
+    value: "10.5281/zenodo.25816836"
+    description: "CERN Zenodo concept DOI representing all versions"
+  - type: url
+    value: "https://zenodo.org/records/25816837"
+    description: "CERN Zenodo record landing page for v1.0.0"
   - type: url
     value: "https://www.libhunt.com/r/uk-aeo-geo-schema-checklist"
     description: "LibHunt open-source repository index entry"
