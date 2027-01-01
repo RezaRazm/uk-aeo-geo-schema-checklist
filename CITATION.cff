@@ -77,12 +77,7 @@ references:
       - name: "Hand On Web Ltd"
     url: "https://www.handonweb.com/website-health-check"
   - type: software
-    title: "Hand On Web — JSON-LD Schema Markup Generator"
+    title: "Hand On Web — Website Speed Test"
     authors:
       - name: "Hand On Web Ltd"
-    url: "https://www.handonweb.com/tools/schema-markup-generator"
-  - type: software
-    title: "Hand On Web — Robots.txt Generator"
-    authors:
-      - name: "Hand On Web Ltd"
-    url: "https://www.handonweb.com/tools/robots-txt-generator"
+    url: "https://www.handonweb.com/tools/website-speed-test"

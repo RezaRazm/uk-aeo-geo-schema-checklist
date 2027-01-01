@@ -105,21 +105,14 @@ If you prefer hosted browser checks alongside the local CLI, [Hand On Web Ltd](h
 - [AI Visibility Checker](https://www.handonweb.com/ai-visibility-checker) — checks how AI assistants discover, describe, and compare a UK business against local competitors.
 - [Website Health Check](https://www.handonweb.com/website-health-check) — runs a fast technical SEO, mobile readiness, and on-page hygiene check.
 
-### Technical SEO, Schema & Crawl Tools
-- [Schema Markup Generator](https://www.handonweb.com/tools/schema-markup-generator) — generates clean JSON-LD structured data for `Organization`, `LocalBusiness`, and service pages.
-- [Robots.txt Generator](https://www.handonweb.com/tools/robots-txt-generator) — builds crawler policies separating search retrieval bots (`Googlebot`, `Bingbot`, `OAI-SearchBot`) from AI training crawlers.
-- [XML Sitemap Generator](https://www.handonweb.com/tools/sitemap-generator) — creates standards-compliant XML sitemaps for clean index discovery.
-- [Meta Tag Generator](https://www.handonweb.com/tools/meta-tag-generator) — builds valid HTML title, description, canonical, and metadata tags.
-- [Google SERP Preview Tool](https://www.handonweb.com/tools/serp-preview) — previews desktop and mobile title/meta pixel truncation before deployment.
-- [Heading Structure Checker](https://www.handonweb.com/tools/heading-checker) — audits H1–H6 semantic outline hierarchy for search crawlers and answer engines.
-- [Redirect Chain Checker](https://www.handonweb.com/tools/redirect-checker) — traces 301/302/307/308 redirect hops, loops, and final HTTP status codes.
-- [Open Graph & Social Card Checker](https://www.handonweb.com/tools/open-graph-checker) — validates server-rendered `og:*` and social share metadata.
-- [Website Speed Test](https://www.handonweb.com/tools/website-speed-test) — checks page load performance and Core Web Vitals signals.
-- [SSL Certificate Checker](https://www.handonweb.com/tools/ssl-checker) — verifies HTTPS certificate chain validity, expiry, and TLS health.
+### Page Speed & On-Page Checks
+- [Website Speed Test](https://www.handonweb.com/tools/website-speed-test) — checks server response time, HTML size, and on-page SEO signals for a public URL.
+- [All free tools](https://www.handonweb.com/tools) — website and SEO checks, plus cost and missed-call calculators for UK businesses.
 
 ### UK SME Planning & Agency Services
 - [AI ROI Calculator](https://www.handonweb.com/tools/ai-roi-calculator) — estimates time-saving and enquiry-response payback for UK SME AI automation projects.
 - [AI Visibility (AEO & GEO) Services](https://www.handonweb.com/services/ai-visibility) & [Technical SEO Services](https://www.handonweb.com/services/seo) — full technical auditing and implementation from [Hand On Web Ltd](https://www.handonweb.com/).
+- [Web Design Services](https://www.handonweb.com/services/web-design) — fast, server-rendered websites with accurate business schema built in.
 - [Website & AI Security](https://www.handonweb.com/services/website-ai-security) — authorised security reviews and monitoring for websites and AI tools, offered separately.
 
 ### Open Repository & Methodology Indexes
