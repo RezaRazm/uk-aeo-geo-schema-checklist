@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.RezaRazm/uk-aeo-geo-schema-checklist",
+  "title": "UK AEO/GEO and Schema Checker",
+  "description": "Check a page for AI crawler access, JSON-LD, indexability and UK address signals. No API key.",
+  "repository": {
+    "url": "https://github.com/RezaRazm/uk-aeo-geo-schema-checklist",
+    "source": "github"
+  },
+  "websiteUrl": "https://www.handonweb.com/services/ai-visibility",
+  "version": "1.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "uk-aeo-geo-schema-checklist",
+      "version": "1.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

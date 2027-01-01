@@ -4,7 +4,7 @@
 
 A practical engineering checklist and zero-dependency Node.js CLI validator (`check-aeo`) for auditing UK SME websites for **Answer Engine Optimisation (AEO)**, **Generative Engine Optimisation (GEO)**, clean **JSON-LD structured data**, and **AI search crawler readiness** (Google AI Overviews / AI Mode, ChatGPT Search, Perplexity, and Claude).
 
-Maintained by [Hand On Web Ltd](https://www.handonweb.com/) (Chester, UK · Companies House `15037917` · ICO `ZC232436` · Google Partner) as part of our open engineering documentation for [AI Visibility & GEO services](https://www.handonweb.com/services/ai-visibility), [Technical SEO services](https://www.handonweb.com/services/seo), and our [free browser SEO & AI tools hub](https://www.handonweb.com/tools).
+Maintained by [Hand On Web Ltd](https://www.handonweb.com/) (Chester, UK · Companies House `15037917` · ICO `ZC232436` · Google Partner for Google Ads) as part of our open engineering documentation for [AI Visibility & GEO services](https://www.handonweb.com/services/ai-visibility), [Technical SEO services](https://www.handonweb.com/services/seo), and our [free browser SEO & AI tools hub](https://www.handonweb.com/tools).
 
 ---
 
@@ -25,6 +25,28 @@ node bin/check-aeo.mjs ./dist/index.html
 # Run unit tests
 npm test
 ```
+
+## Use it from an AI assistant (MCP server)
+
+Version 1.1.0 adds a read-only [Model Context Protocol](https://modelcontextprotocol.io/) server with no API key and no dependencies. Add it to any MCP client that supports stdio servers:
+
+```json
+{
+  "mcpServers": {
+    "uk-aeo-geo-schema-checklist": {
+      "command": "npx",
+      "args": ["-y", "github:RezaRazm/uk-aeo-geo-schema-checklist"]
+    }
+  }
+}
+```
+
+| Tool | What it does |
+|---|---|
+| `check_url` | Fetches one page with its `robots.txt` and `llms.txt`, then runs the checks |
+| `check_html` | Runs the page checks on HTML you paste in, with no network requests |
+
+The server runs on your own computer and sends nothing to Hand On Web. `check_url` can open any address your computer can reach, so only connect it to assistants you trust.
 
 ---
 
@@ -98,6 +120,7 @@ If you prefer hosted browser checks alongside the local CLI, [Hand On Web Ltd](h
 ### UK SME Planning & Agency Services
 - [AI ROI Calculator](https://www.handonweb.com/tools/ai-roi-calculator) — estimates time-saving and enquiry-response payback for UK SME AI automation projects.
 - [AI Visibility (AEO & GEO) Services](https://www.handonweb.com/services/ai-visibility) & [Technical SEO Services](https://www.handonweb.com/services/seo) — full technical auditing and implementation from [Hand On Web Ltd](https://www.handonweb.com/).
+- [Website & AI Security](https://www.handonweb.com/services/website-ai-security) — authorised security reviews and monitoring for websites and AI tools, offered separately.
 
 ### Open Repository & Methodology Indexes
 - [CERN Zenodo Permanent Archive (v1.0.0 DOI: `10.5281/zenodo.25816837`)](https://doi.org/10.5281/zenodo.25816837) · [Concept DOI (`10.5281/zenodo.25816836`)](https://doi.org/10.5281/zenodo.25816836)
