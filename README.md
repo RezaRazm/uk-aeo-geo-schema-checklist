@@ -128,6 +128,7 @@ If you prefer hosted browser checks alongside the local CLI, [Hand On Web Ltd](h
 - [Protocols.io Public Workspace — UK AEO/GEO & Schema Audit Methodology](https://www.protocols.io/workspaces/hand-on-web---uk-aeo-geo-and-schema-audit-methodol)
 - [Tableau Public Interactive Viz — UK SME AEO, GEO & Schema Audit Checklist 2026](https://public.tableau.com/app/profile/hand.on.web.ltd/viz/UKSMEAEOGEOandSchemaAuditChecklist2026-HandOnWeb/Sheet1)
 - [Tableau Public chart: UK businesses using AI, by number of staff, 2023 to 2026](https://public.tableau.com/app/profile/hand.on.web.ltd/viz/UKBusinessAIUsebySize2023to2026-HandOnWeb/UKAIusebybusinesssize) (Office for National Statistics survey data)
+- [Tableau Public chart: what UK local business websites leave out, January 2027](https://public.tableau.com/app/profile/hand.on.web.ltd/viz/UKLocalBusinessSEOGaps2027-HandOnWeb/UKlocalSEOgaps2027) (443 websites checked)
 - [Open dataset: AI readiness of 443 UK local business websites, January 2027](https://doi.org/10.6084/m9.figshare.35535337)
 - [UK robots.txt, llms.txt and LocalBusiness schema reference sheet](https://3r1xi0y5cj.apidog.io/uk-robots-txt-llms-txt-and-localbusiness-schema-reference-sheet-2027-2584383m0) with copy-ready examples
 
